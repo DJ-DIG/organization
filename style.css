@@ -1,0 +1,45 @@
+body {
+  margin: 50px;
+  background-color: rgb(247, 231, 141);
+  /* background-image: url(background.png); */
+  background-size:cover;
+  background-repeat: no-repeat;
+}
+
+h1 {
+  font-family: Arial;
+  color:rgb(245, 30, 30);
+}
+
+i {
+  color:rgb(47, 0, 255);
+}
+
+h2 {
+  color:chartreuse;
+}
+
+#item {
+  margin: 50px;
+}
+
+table {
+  margin: 50px;
+  font: bold;
+  font-size: x-large;
+  font-family: Arial;
+  color:rgb(78, 4, 252);
+}
+
+table th, table td {
+  /*padding-top: 15px;    上余白 */
+  padding-bottom: 15px; /* 下余白 */
+}
+
+a:link {
+color:rgb(68, 0, 255);
+}
+
+a:visited {
+color:rgb(2, 154, 255);
+}
