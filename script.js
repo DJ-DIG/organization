@@ -51,13 +51,13 @@ a06.addEventListener('click', (e) => {
 
 a07.addEventListener('click', (e) => {
     e.preventDefault();
-    window.open('07_衣浦1TM製造.pdf', '衣浦1TM製造','_blank', 'noopener,noreferrer');
+    window.open('07_衣浦1TM製造.pdf', '衣浦1TM_製造','_blank', 'noopener,noreferrer');
     return false;
 });
 
 a08.addEventListener('click', (e) => {
     e.preventDefault();
-    window.open('08_衣浦1TM技室.pdf', '衣浦1TM技室','_blank', 'noopener,noreferrer');
+    window.open('08_衣浦1TM技室.pdf', '衣浦1TM_技室','_blank', 'noopener,noreferrer');
     return false;
 });
 
